@@ -240,7 +240,7 @@ nav a[aria-current="page"] {
     transform: translateX(-50%);
     z-index: 3;                /* paling depan */
     display: block;
-    max-width: 90%;             /* silakan atur sesuai ukuran yang pas */
+    max-width: 90%;             /* atur sesuai ukuran yang pas */
     height: 90%;
     width: auto;
     object-fit: contain;
