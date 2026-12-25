@@ -468,7 +468,6 @@ nav a[aria-current="page"] {
 
 .avatar {
     flex: 0 0 auto;
-    min-width: 260px;
     text-align: center;
 }
 
@@ -487,7 +486,6 @@ nav a[aria-current="page"] {
     padding: 8px 16px;
     margin-top: 8px;
     font-size: 0.76rem;
-    white-space: nowrap;
 }
 
 .isi-testimoni h3 {
