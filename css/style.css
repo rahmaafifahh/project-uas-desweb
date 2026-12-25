@@ -242,7 +242,7 @@ nav a[aria-current="page"] {
     display: block;
     max-width: 900px;             /* atur sesuai ukuran yang pas */
     height: auto;
-    width: 75%;
+    width: 80%;
     object-fit: contain;
     object-position: bottom center; /* paksa isi foto nempel ke bawah, bukan di tengah */
     margin: 0;
@@ -486,6 +486,10 @@ nav a[aria-current="page"] {
     padding: 8px 10px;
     margin-top: 8px;
     font-size: 0.76rem;
+    text-align: center;
+    white-space: nowrap;
+    width: max-content;
+    max-width: none;
 }
 
 .isi-testimoni h3 {
