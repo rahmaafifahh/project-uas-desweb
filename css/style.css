@@ -235,14 +235,14 @@ nav a[aria-current="page"] {
 /* Lapisan 3: Foto bersama di bagian bawah tengah */
 .foto-depan {
     position: absolute;
-    bottom: 0;
+    bottom: -80px;
     left: 50%;
     transform: translateX(-50%);
     z-index: 3;                /* paling depan */
     display: block;
-    max-width: 90%;             /* atur sesuai ukuran yang pas */
-    height: 90%;
-    width: auto;
+    max-width: 900px;             /* atur sesuai ukuran yang pas */
+    height: auto;
+    width: 75%;
     object-fit: contain;
     object-position: bottom center; /* paksa isi foto nempel ke bawah, bukan di tengah */
     margin: 0;
